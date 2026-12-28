@@ -1,0 +1,8 @@
+# Figma exports / OS noise
+.DS_Store
+Thumbs.db
+*.tmp
+*.bak
+
+# Local design working files
+*.fig~
